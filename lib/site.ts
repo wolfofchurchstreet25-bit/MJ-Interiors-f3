@@ -23,7 +23,7 @@ export const site = {
     {
       title: 'Kitchen & bathroom planning',
       description:
-        'Detailed layouts, material selection and joinery drawings for the hardest-working rooms.',
+        'Detailed layouts and material selection for the hardest-working rooms.',
     },
     {
       title: 'Commercial spaces',
@@ -31,7 +31,7 @@ export const site = {
     },
     {
       title: 'Design consultation',
-      description: 'A two-hour session at your space with practical advice you can act on straight away.',
+      description: 'A session at your space with practical advice you can act on straight away.',
     },
   ],
   projects: [
